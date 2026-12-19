@@ -1,5 +1,7 @@
 # MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-routinerun-routinerun-c2c8ebd5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-routinerun-routinerun-c2c8ebd5)
+
 Two servers, both Streamable HTTP without sessions.
 
 | Server | Sign-in | For |
